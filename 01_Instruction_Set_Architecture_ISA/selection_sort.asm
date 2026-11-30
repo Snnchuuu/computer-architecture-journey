@@ -1,5 +1,5 @@
 ; ==============================================================================
-; BM-311 Bilgisayar Mimarisi - Ödev
+; BM-311 Bilgisayar Mimarisi 
 ; Ödevin Tanımı: Her satırı 16 bit olan bir hafızada 1000-1999 adresleri arasında
 ; yer alan 1000 adet sırasız tamsayı dizisini seçme sıralama (selection sort)
 ; algoritmasıyla yerinde sıralayan bir programı komut kümesini kullanarak yazınız.
